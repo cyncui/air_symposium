@@ -16,7 +16,7 @@ function GridOverlay({ className, ...props }: React.ComponentProps<"div">) {
   }, []);
   return (
     <div
-      className={`fixed inset-0 z-100 pointer-events-none ${className}`}
+      className={clsx("fixed inset-0 z-100 pointer-events-none", className)}
       {...props}
     >
       <div className="subsection h-full mx-auto">
