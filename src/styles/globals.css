@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: oklch(65.8% 0.218 33.6);
   --foreground: oklch(95.1% 0.024 85.8);
