@@ -4,7 +4,7 @@ import Arrow from "@/assets/icons/icon_arrow-top-right.svg";
 export const Footer = () => {
   return (
     <footer className="bg-stone-100 text-background py-7.5">
-      <div className="px-7.5 max-w-[2160px] mx-auto">
+      <div className="px-7.5 max-w-540 mx-auto">
         <div className="mb-6">
           <a
             className="inline-block items-center-safe text-2xl md:text-4xl lg:text-6xl 2xl:text-7xl mb-6 group hover:text-theme-dark hover:fill-theme-dark focus:text-theme-dark focus:fill-theme-dark fill-background not-focus:transition-colors font-medium"
@@ -17,18 +17,18 @@ export const Footer = () => {
             relations.ca{" "}
             <Arrow className="inline-flex size-[1em] -translate-x-1/5 fill-inherit" />
           </a>
-          <hr className="border-t border-[#FA4A23]" />
+          <hr className="border-t border-[var(--brand-orange)]" />
         </div>
         <div className=" mx-auto grid gap-8 lg:grid-cols-3 mb-12 grid-col-1 text-body">
           {/* Column 1 */}
           <div>
-            <p className="mb-4">
+            <p className="mb-4 text-pretty">
               The symposium is a project by Asian-Indigenous Relations, a
               collective based in &ldquo;vancouver&rdquo;. It is supported in
               part by funding from the Social Sciences and Humanities Research
               Council.
             </p>
-            <p className="mb-4">
+            <p className="mb-4 text-pretty">
               This site was created by{" "}
               <a
                 className="underline link"
