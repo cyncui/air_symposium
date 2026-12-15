@@ -24,7 +24,7 @@ export const Header = () => {
         "inset-x-0 fixed top-0 z-50 font-serif bg-gradient-to-b from-background to-transparent"
       )}
     >
-      <nav className="py-4 px-7.5 max-w-[2160px] mx-auto flex justify-between items-center">
+      <nav className="py-4 px-7.5 max-w-540 mx-auto flex justify-between items-center">
         <Link
           href="/"
           className="hover:scale-110 hover:-rotate-5 ease-[cubic-bezier(0.34,1.86,0.64,1)] duration-500 transition-transform"
