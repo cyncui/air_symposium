@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 
 :root {
+  --brand-ink: #a23400;
+  --brand-orange: #fa4a23;
+  --brand-paper: #f6eedd;
   --background: oklch(65.8% 0.218 33.6);
   --foreground: oklch(95.1% 0.024 85.8);
   --theme: oklch(65.8% 0.218 33.6);
