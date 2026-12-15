@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import "@/styles/globals.css";
 import { GeistSans } from "geist/font/sans";
 import { Pinyon_Script } from "next/font/google";
@@ -33,7 +34,7 @@ const formom = localFont({
 export default function App({ Component, pageProps }: AppProps) {
   return (
     <main
-      className={`${GeistSans.variable} ${pinyonScript.variable} ${formom.variable} min-h-screen font-sans text-body`}
+      className={clsx(GeistSans.variable, pinyonScript.variable, formom.variable, "min-h-dvh font-sans text-body")}
     >
       <GridOverlay />
       <Header />

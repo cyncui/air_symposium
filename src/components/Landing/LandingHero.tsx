@@ -7,8 +7,8 @@ import { backOut, motion } from "motion/react";
 
 export const LandingHero = () => {
   return (
-    <section className="md:h-[50rem] 3xl:h-[60rem] bg-background">
-      <div className="min-h-[30rem] h-[100svh] max-h-[60rem] w-full flex flex-col justify-center items-center">
+    <section className="md:h-200 3xl:h-240 bg-background">
+      <div className="min-h-120 h-svh max-h-240 w-full flex flex-col justify-center items-center">
         <div className="px-7.5 mx-auto my-auto">
           <div className="relative">
             <motion.h1
@@ -45,8 +45,8 @@ export const LandingHero = () => {
                 height={140}
               />
             </motion.div>
-            <OrnamentFlourishA className="max-md:hidden absolute -top-0 right-0 -translate-y-full" />
-            <OrnamentFlourishB className="max-md:hidden absolute bottom-0 left-0 translate-y-full" />
+            <OrnamentFlourishA className="max-md:hidden absolute -top-0 end-0 -translate-y-full" />
+            <OrnamentFlourishB className="max-md:hidden absolute bottom-0 start-0 translate-y-full" />
           </div>
           {/* <div className="absolute left-1/2 top-[calc(50%-1rem)] transform -translate-x-1/2 -translate-y-1/2 pointer-events-none">
             <Image
