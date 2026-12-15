@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
@@ -14,15 +15,13 @@ export const MobileSchedule = () => {
           Opening Ceremony
         </h1>
         <ChevronDown
-          className={`h-10 w-10 transform transition-transform duration-200 ${
-            isOpen ? "rotate-180" : ""
-          }`}
+          className={clsx("size-10 transform transition-transform duration-200", isOpen ? "rotate-180" : "")}
         />
       </button>
 
       {isOpen && (
         <section className="mt-2 px-4 text-sm max-h-64 overflow-y-auto space-y-2">
-          <h2>
+          <h2 className="text-balance">
             Teach-In: Stories, Lessons, and Reflections of past and present
             solidarity
           </h2>
