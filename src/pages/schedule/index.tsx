@@ -1,4 +1,5 @@
 "use client";
+import clsx from "clsx";
 
 import { useState, useEffect, useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -232,7 +233,7 @@ export default function SchedulePage() {
   return (
         <main>
       <div 
-        className="min-h-[600px] max-sm:min-h-screen mt-30 relative overflow-hidden max-sm:w-full px-7.5 mx-auto w-10/12 flex"
+        className="min-h-150 max-sm:min-h-dvh mt-30 relative overflow-hidden max-sm:w-full px-7.5 mx-auto w-10/12 flex"
         onMouseEnter={() => setIsHoveringSchedule(true)}
         onMouseLeave={() => setIsHoveringSchedule(false)}
       >
@@ -240,17 +241,13 @@ export default function SchedulePage() {
         <div className="flex gap-6 mb-6 md:gap-8 md:mb-8 lg:gap-10 lg:mb-10">
           <button
             onClick={() => setActiveTab("main")}
-            className={`text-lg font-normal transition-opacity md:text-xl lg:text-2xl ${
-              activeTab === "main" ? "opacity-100" : "opacity-70"
-            }`}
+            className={clsx("text-lg font-normal transition-opacity md:text-xl lg:text-2xl", activeTab === "main" ? "opacity-100" : "opacity-70")}
           >
             Main Schedule
           </button>
           <button
             onClick={() => setActiveTab("events")}
-            className={`text-lg font-normal transition-opacity md:text-xl lg:text-2xl ${
-              activeTab === "events" ? "opacity-100" : "opacity-70"
-            }`}
+            className={clsx("text-lg font-normal transition-opacity md:text-xl lg:text-2xl", activeTab === "events" ? "opacity-100" : "opacity-70")}
           >
             All-Day Events
           </button>
@@ -269,20 +266,16 @@ export default function SchedulePage() {
                   <div key={`${time}-${index}`} className="flex items-center">
                     <button
                       onClick={() => handleDateChange(dates[index])}
-                      className={`text-4xl max-sm:text-2xl font-medium w-32 max-sm:w-24 text-left transition-opacity ${
-                        selectedDate === dates[index]
+                      className={clsx("text-4xl max-sm:text-2xl font-medium w-32 max-sm:w-24 text-start transition-opacity", selectedDate === dates[index]
                           ? "opacity-100"
-                          : "opacity-70"
-                      }`}
+                          : "opacity-70")}
                     >
                       {dates[index]}
                     </button>
                     <div
-                      className={`w-px h-10 mx-6 transition-opacity md:h-12 md:mx-8 lg:h-14 lg:mx-10 xl:h-16 xl:mx-12 ${
-                        selectedTime === time
+                      className={clsx("w-px h-10 mx-6 transition-opacity md:h-12 md:mx-8 lg:h-14 lg:mx-10 xl:h-16 xl:mx-12", selectedTime === time
                           ? "bg-white opacity-100"
-                          : "bg-white opacity-40"
-                      }`}
+                          : "bg-white opacity-40")}
                     ></div>
                     <div className="flex-1">
                       {activeTab === "main" && (
@@ -299,9 +292,7 @@ export default function SchedulePage() {
                               setVisibleTimeIndex(timeIndex - 1);
                             }
                           }}
-                          className={`text-4xl max-sm:text-2xl font-medium transition-opacity text-left ${
-                            selectedTime === time ? "opacity-100" : "opacity-70"
-                          }`}
+                          className={clsx("text-4xl max-sm:text-2xl font-medium transition-opacity text-start", selectedTime === time ? "opacity-100" : "opacity-70")}
                           animate={{
                             scale: selectedTime === time ? 1.05 : 1,
                           }}
@@ -368,7 +359,7 @@ export default function SchedulePage() {
               ) : (
                 <>
                   {currentContent.events.map((event: any, index: number) => (
-                    <div key={index} className="md:pl-6 lg:pl-8">
+                    <div key={index} className="md:ps-6 lg:ps-8">
                       <h3 className="text-3xl font-serif mb-1 ">
                         {event.title}
                       </h3>
